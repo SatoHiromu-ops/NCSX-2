@@ -1,6 +1,7 @@
 
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class CountdownTimer : MonoBehaviour
 {
@@ -23,6 +24,9 @@ public class CountdownTimer : MonoBehaviour
             {
                 remainingTime = 0;
                 Debug.Log("TIME UP!");
+
+                // リザルトシーンへ移動
+                SceneManager.LoadScene("Result");
             }
 
             UpdateTimerDisplay();
