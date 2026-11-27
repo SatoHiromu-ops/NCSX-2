@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using TMPro;
 
@@ -10,9 +9,15 @@ public class ScoreManager : MonoBehaviour
 
     private int score = 0;
 
+    public int Score
+    {
+        get { return score; }
+    }
+
     void Awake()
     {
         Instance = this;
+        DontDestroyOnLoad(gameObject);
         UpdateScoreText();
     }
 
